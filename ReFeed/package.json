@@ -1,0 +1,32 @@
+{
+  "name": "refeed",
+  "version": "2.0.0",
+  "description": "ReFed - A sustainable donation platform with real-time tracking",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd refeed-project && npm run dev",
+    "start": "concurrently \"npm run start:server\" \"npm run start:client\"",
+    "start:server": "cd server && npm start",
+    "start:client": "cd refeed-project && npm run preview",
+    "build": "npm run build:server && npm run build:client",
+    "build:server": "cd server && npm run build",
+    "build:client": "cd refeed-project && npm run build",
+    "install-all": "npm install && cd server && npm install && cd ../refeed-project && npm install",
+    "clean": "rimraf node_modules server/node_modules refeed-project/node_modules"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "rimraf": "^5.0.5"
+  },
+  "keywords": [
+    "refeed",
+    "donation",
+    "tracking",
+    "volunteer",
+    "sustainability"
+  ],
+  "author": "",
+  "license": "ISC"
+}
